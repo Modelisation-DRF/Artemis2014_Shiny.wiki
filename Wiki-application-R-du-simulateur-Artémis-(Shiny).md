@@ -224,4 +224,26 @@ Lorsque la simulation est terminée, la page des résultats de la simulation s'a
 
 **d.** Le bouton "Réinitialiser" permet d'effacer les résultats de simulation et de revenir à l'étape d'initilisation du modèle.
 
-**e.** La fenêtre "Exportation des résultats" permet d'exporter les résultats de simulation sous format .csv. Trois échelles d'exportation sont disponible soit l'échelle de l'arbre où chaque ligne représente un arbre d'une placette à une étape de simulation, l'échelle de la placette où les arbres de chaque groupe d'espèce et de chaque placette sont sommés pour chaque période de simulation. Il est également possible de sélectionner la sortie à l'échelle du billon où chaque arbre de chaque placette à chaque étape de simulation est divisé en billon. Le billonnage des arbre d'essence feuillus nobles est effectué selon la classification de Petro et Calvert à l'aide des équation de Havreljuk et al. (2015) pour l'option DHP_Provincial ou de Havreljuk en préparation pour l'option "DHP_Régionalisé". Le billonnage des feuillus intolérants et des résineux est fait à l'aide du modèle Sybille (Schneider et al. 2013)
+**e.** La fenêtre "Exportation des résultats" permet d'exporter les résultats de simulation sous format .csv. Trois échelles d'exportation sont disponible soit l'échelle de l'arbre où chaque ligne représente un arbre d'une placette à une étape de simulation, l'échelle de la placette où les arbres de chaque groupe d'espèce et de chaque placette sont sommés pour chaque période de simulation. Il est également possible de sélectionner la sortie à l'échelle du billon où chaque arbre de chaque placette à chaque étape de simulation est divisé en billon. Le billonnage des arbre d'essence feuillus nobles est effectué selon la classification de Petro et Calvert à l'aide des équation de Havreljuk et al. (2015) pour l'option DHP_Provincial ou de Havreljuk en préparation pour l'option "DHP_Régionalisé". Le billonnage des feuillus intolérants et des résineux est fait à l'aide du modèle Sybille (Schneider et al. 2013).
+
+# **Références**
+
+**Bilodeau-Gauthier, S., H. Power, F. Guillemette et S. Bédard.** 2021. Solutions pour mieux simuler l’évolution des peuplements situés sur les végétations potentielles de l’érablière dans un contexte d’envahissement par le hêtre. Gouvernement du Québec, Direction de la recherche forestière. Avis technique SSRF-24. 26p.
+
+**D’Orangeville, L., D. Houle, L. Duchesne, R.P. Phillips, Y. Bergeron et D. Kneeshaw.** 2018. Beneficial effects of climate warming on boreal tree growth may be transitory. Nature Communications. DOI: 10.1038/s41467-018-05705-4.
+
+**Fortin, M. et L. Langevin.** 2010. Artémis-2009 : un modèle de croissance basé sur une approche par tiges individuelles pour les forêts du Québec. Gouvernement du Québec, Direction de la recherche forestière. Mémoire de recherche no 156. 48p.
+
+**Fortin, M.** 2014. Using a segmented logistic model to predict trees to be harvested in forest growth forecasts. Forest Systems 23(1): 139-152.
+
+**Havreljuk, F., F. Guillemette, I. Auger et S. Bédard.** (soumis). Modèles régionalisés de répartition des volumes par classes de qualité des billes pour l’érable à sucre et le bouleau jaune. Gouvernement du Québec, Direction de la recherche forestière. Note de recherche forestière. 
+
+**Havreljuk, F., S. Bédard, F. Guillemette, et J. DeBlois.** 2015. Predicting log grade volumes in northern hardwood stands of southern Quebec. ISCHP 2015: 5th International Scientific Conference on Hardwood Processing. Quebec City, Canada, p. 107-114.
+
+**Power, H., I. Auger, M.-C. Lambert, M. Fortin et M. Bouchard.** 2025. The effect of ontogeny, competition, site and climate on background mortality for trees of nine species in Canadian boreal forest. Can. J. For. Res. 55:1-15.
+
+**Power, H.** 2021. Artémis 2014 v. 4.2.0. Une nouvelle version du modèle de croissance. Gouvernement du Québec, Direction de la recherche forestière. Avis technique SSRF-27. 15p.
+
+**Schneider, R., M. Fortin et J.-P. Saucier.** 2013. Équations de défilement en forêt naturelle pour les principales essences commerciales du Québec. Gouvernement du Québec, Direction de la recherche forestière. Mémoire de recherche forestière no 167. 40p.
+
+**Wang, J., A. Taylor et L. D’Orangeville.** 2023. Warming-induced tree growth may help offset increasing disturbance across the Canadian boreal forest. PNAS 120 (2):1-10. https://doi.org/10.1073/pnas.2212780120.
