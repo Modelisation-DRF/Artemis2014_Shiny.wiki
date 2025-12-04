@@ -206,3 +206,22 @@ L'application permet de simuler l'évolution des placettes échantillon en péri
 
 **c.** La fenêtre de configuration actuelle TBE permet de visualiser quelles décennies se veront affecté par un effet de défoliation par la TBE.
 
+# Résultats de simulation
+
+Lorsque la simulation est terminée, la page des résultats de la simulation s'affiche (Figure 9).
+
+
+
+![Figure 9](https://github.com/user-attachments/assets/2bd80c2b-840d-41e1-b5bd-d0f03d8d5c19)
+
+**Figure 9. Résultats de simulation**
+
+**a.** La fenêtre d'option de visualisation permet de sélectionner le groupe d'espèce, la variable et les placettes pour lesquelle on veut visualiser les résultats. Par défault, le groupe d'espèce "TOT" est sélectionné. Ce groupe représente la somme de tout les groupes d'espèces présents dans les simulations. Tous les groupes d'espèces présents dans les résultats de simulation peuvent être sélectionnés. Les variable que l'on peut sélectionner pour visualisation sont: la surface terrière marchande, le volume marchand brut, le diamètre moyen quadratique et le nombre de tiges marchande par hectare. Selon les vartiable sélectionnées le graphique affichés à la fenêtre "c" seront mis à jours.
+
+**b.** Le bas de la fenêtre "Option de visualisation" présente une sommaire des options de simulation choisies.
+
+**c.** la Fenêtre de visualisation permet de visualiser graphiquement les résultats de la simulation.
+
+**d.** Le bouton "Réinitialiser" permet d'effacer les résultats de simulation et de revenir à l'étape d'initilisation du modèle.
+
+**e.** La fenêtre "Exportation des résultats" permet d'exporter les résultats de simulation sous format .csv. Trois échelles d'exportation sont disponible soit l'échelle de l'arbre où chaque ligne représente un arbre d'une placette à une étape de simulation, l'échelle de la placette où les arbres de chaque groupe d'espèce et de chaque placette sont sommés pour chaque période de simulation. Il est également possible de sélectionner la sortie à l'échelle du billon où chaque arbre de chaque placette à chaque étape de simulation est divisé en billon. Le billonnage des arbre d'essence feuillus nobles est effectué selon la classification de Petro et Calvert à l'aide des équation de Havreljuk et al. (2015) pour l'option DHP_Provincial ou de Havreljuk en préparation pour l'option "DHP_Régionalisé". Le billonnage des feuillus intolérants et des résineux est fait à l'aide du modèle Sybille (Schneider et al. 2013)
