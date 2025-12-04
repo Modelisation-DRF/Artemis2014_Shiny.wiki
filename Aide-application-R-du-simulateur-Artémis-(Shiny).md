@@ -1,5 +1,12 @@
 ![Logo Artémis](https://github.com/user-attachments/assets/bbf13803-d102-4efe-8c7b-c66c49b4d9e6)
 
+# Bienvenue dans le Wiki de l'aplication R du simulateur Artémis 2014
+
+L'application R du simulateur Artémis est une Shiny qui permet d'utiliser toutes les fonctionnalités du package Artémis 2014.
+
+Le package Artémis 2014 regroupe une grande partie des fonctionnalités d'Artémis 2014 sur Capsis en plus de permettre de simuler des données climatiques et d'utiliser différents modules d'accroissements et de mortalité sensibles au climat. Il est à la fois possible d'utiliser les paramètres les plus récents d'Artémis 2014 (version 4.3.2) de même que des équations sensibles au climat. Cette application a été développée dans le but de faire des prévisions de croissance qui sont alimentée par des projections climatiques.
+
+
 # **Aide application R du simulateur Artémis 2014**
 Le simulateur Artémis-2014 est un simulateur de croissance à l’échelle de l’arbre indépendant des distances. Il est adapté à la simulation de l’évolution des peuplements de la majorité des types de forêts du Québec. Il simule l’évolution des caractéristiques dendrométriques des arbres de plus de 9,0 cm. Il nécessite des données d’initialisation qui sont généralement contenus dans les inventaires dendrométriques usuels effectués au Québec. Il se base sur 3 modules de croissance (mortalité, accroissement en diamètre et recrutement d’arbres marchands) et différents modules statique (estimation de la hauteur, tarif de cubage, billonnage). L’application R en plus d’intégrer la version de base du simulateur, inclue des fonctions d’accroissement et de mortalités sensibles au climat qui peuvent être activées par l’utilisateur. Lors de l’utilisation des fonctions d’accroissement et de mortalité sensibles au climat, l’utilisateur doit fournir des projections climatiques ou utiliser le module de génération de prévisions climatiques intégré à cette version du simulateur.
 
