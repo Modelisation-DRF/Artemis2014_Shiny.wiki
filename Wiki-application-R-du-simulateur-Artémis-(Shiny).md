@@ -30,7 +30,7 @@ En cliquant sur l’icône du menu déroulant situé en haut de l’interface gr
 
 **b.** Données d’inventaire de départ
 
-L’utilisation du simulateur nécessite qu’on lui fournisse des données d’inventaire de départ. Ces données doivent être fournies dans un fichier de format csv **dont le caractère de délimitation est le point-virgule (;)**. La sélection du fichier se fait en cliquant sur le bouton **« Parcourir » (Figure 1-b)**. Les données d’inventaire doivent prendre la forme d’une liste d’arbres regroupés au sein de placettes échantillon de 400m2 de superficie. Si les données proviennent de placettes de dimensions différentes, les valeurs inscrites dans le champ « Nombre » devront être ajustées en conséquence. Chaque ligne inclut l’information spécifique à un arbre ou à un groupe d’arbres partageant les mêmes caractéristiques. Les arbres recensés dans le fichier doivent avoir plus de 9,0 cm de diamètre à hauteur de poitrine. Le fichier doit comprendre chacune des colonnes présentées au **Tableau 1**. Le nom des colonnes doit être respecté (non sensible à la casse), mais pas l’ordre de celles-ci. Si les données de certaines colonnes ne sont pas disponibles, on doit laisser la colonne vide ou y inscrire la valeur « NA ».
+L’utilisation du simulateur nécessite qu’on lui fournisse des données d’inventaire de départ. Ces données doivent être fournies dans un fichier de format csv **dont le caractère de délimitation est le point-virgule (;)**. La sélection du fichier se fait en cliquant sur le bouton **« Parcourir » (Figure 1-b)**. Les données d’inventaire doivent prendre la forme d’une liste d’arbres regroupés au sein de **placettes échantillon de 400m2 de superficie**. Si les données proviennent de placettes de dimensions différentes, les valeurs inscrites dans le champ « Nombre » devront être ajustées en conséquence. Chaque ligne inclut l’information spécifique à un arbre ou à un groupe d’arbres partageant les mêmes caractéristiques. Les arbres recensés dans le fichier doivent avoir plus de 9,0 cm de diamètre à hauteur de poitrine. Le fichier doit comprendre chacune des colonnes présentées au **Tableau 1**. Le nom des colonnes doit être respecté (non sensible à la casse), mais pas l’ordre de celles-ci. Si les données de certaines colonnes ne sont pas disponibles, on doit laisser la colonne vide ou y inscrire la valeur « NA ».
 
 **Tableau 1. Liste des colonnes du fichier d’inventaire de départ.**
 
@@ -158,7 +158,9 @@ Suite à la simulation des données climatiques, à l’importation des données
 **d.** Comme pour le module d’accroissement, il est possible d’utiliser le module de mortalité basé sur les équations de Power (2025) si des données climatiques ont été fournie ou simulées. Si le module de mortalité original est sélectionné c’est alors le module de mortalité d’Artémis 2014 qui est appliqué (Power 2021).
 
 
-![Figure 6](https://github.com/user-attachments/assets/ae129fb0-b4bb-46a8-bd6e-55d624269646)
+
+
+![Figure 6](https://github.com/user-attachments/assets/98997910-587a-4f33-93d0-515533cf45ea)
 
 **Figure 6 Menu des paramètres de simulation (suite)**
 
@@ -166,9 +168,41 @@ Suite à la simulation des données climatiques, à l’importation des données
 
 **b.** On peut choisir d’effectuer la simulation avec un climat évolutif ou avec un climat constant. Cette option est seulement disponible lorsque l’on a préalablement simulé des données climatiques ou importée des simulations de données climatiques. Lorsque l’option évolution du climat est sélectionnée, le modèle utilisera le climat correspondant à la période calendaire de chaque pas de simulation. Lorsque ce n’est pas le cas, le climat moyen de la période 1991-2020 sera utilisé.
 
+## **Traitements de coupe**
+
 L’application R du simulateur Artémis permet de simuler des traitements de coupe à différentes étapes de simulation. Lorsque la case « Traitement de coupe » est activée, un menu permettant de paramétrer les traitements de coupe est activé (Figure 7).
 
 
 
 
+![Image 7](https://github.com/user-attachments/assets/3de09d65-f317-43a4-a282-4fd498bcc959)
+
+**Figure 7. Interface de modulation des traitements de coupe**
+
+**a.** La case "Décennie de coupe" permet d'identifier à quelle période de simulation la coupe s'appliquera. Il est possible de faire des coupes sur plusieurs périodes de simulations. Il suffit de sélectionner une après l'autre les décennies avec les types de coupes à appliquer.
+
+**b.** Le type de coupe permet de sélectionner un algorithme de prélèvement afin d'effectuer la coupe. Les algorithme de prélèvement établissent une probabilité de prélèvement en fonction de l'espèce, la taille et le type de coupe effectué (Fortin 2014). Les types de coupes disponibles sont similaires à l'option "Coupes automatisées pour les forêts du Québec" disponible dans la version Capsis du modèle.
+
+**c.** L'application permet de moduler le prélèvement de l'algorithme pour diminuer ou augmenter la probabilité de prélèvement. L'optin modificateur simple permet d'entrer directement dans la case "Modificateur %" le facteur de modulation souhaité. Si le facteur est positif (ex. 50%), le prélèvement sera augmenté de 50% alors que si il est négatif (ex. -50%), il sera diminué de cette proportion. L'option Fichier permet d'importer un fichier où la modulation est spécifique à chacune des essences. Ce fichier doit être de format .csv ou .xls et contenir une colone "ess_ind" pour identifier l'essence sur l'aquelle la dodification doit être appliquée et une colone "modifier" qui est le % de modification. Les valeurs dans la colone "modifier" doivent se situer entre -80 et 160%. Si la valeur de la colone "modifier dépasse cette valeur, aucun modificateur sera appliqué.
+
+**d.** Le bouton "Effacer toutes les coupes" permet de réinitialiser le module de coupe
+
+**e.** La fenêtre "Configuraton actuelle des coupes" permet de visualiser les numéros de traitment qui sont appliqué à chacune des décennies ainsi que leurs modificateurs associés.
+
+## **Simulation de la Tordeuse des bourgeons de l'épinette**
+
+L'application permet de simuler l'évolution des placettes échantillon en période de défoliation modérées à sévères causées par la tordeuse des bourgeons de l'épinette (Figure 8). Cette option n'est cependant possible que si les modules d'accroissement et de mortalité sélectionnés sont les modules originaux d'Artémis 2014.  
+
+
+
+
+![Figure 8](https://github.com/user-attachments/assets/8e89bcf8-9ac0-4413-af53-5ca137266ba4)
+
+**Figure 8. Interface de modulation des traitements de coupe**
+
+**a.** Période de simulation à la quelle appliqué un effet de défoliation modéré à sévère de la tordeuse des bourgeons de l'épinette. Lorsque l'onsélectionne l'option "Défoliation TBE" Présent avec une décennie de simulation, le modèle appliquera cet effet à cette période. On peut une à la suite de l'autre appliquer des défoliations TBE à différentes decennies.
+
+**b.**  Le boutton "Effacer défoliation TBE" permet de réinitialiser les défoliation TBE et de revenir à un scénario d'évolution sans effet TBE.
+
+**c.** La fenêtre de configuration actuelle TBE permet de visualiser quelles décennies se veront affecté par un effet de défoliation par la TBE.
 
