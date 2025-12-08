@@ -1,4 +1,4 @@
 # Documentation
--[[Aide application simulateur Artémis]]
+-[[Wiki application R du simulateur Artémis (Shiny)]]
 -[[Annexe 1]]
 -[[Annexe 2]]
