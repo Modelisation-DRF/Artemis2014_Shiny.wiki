@@ -51,11 +51,10 @@ Mélèze du Japon | Larix leptolepis | MEJ
 Mélèze laricin | Larix laricina | MEL
 Mélèze européen | Larix decidua | MEU
 Pin blanc | Pinus strobus | PIB
-
-
-
-<!--EndFragment-->
-</body>
-
-</html>
+Pin gris | Pinus banksiana | PIG
+Pin rouge | Pinus resinosa | PIR
+Pin sylvestre | Pinus sylvestris | PIS
+Pruche de l'Est | Tsuga canadensis | PRU
+Thuya occidental | Thuya occidentalis | THO
+Sapin baumier | Abies balsamea | SAB
 
