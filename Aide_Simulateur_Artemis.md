@@ -50,7 +50,6 @@ Espece | Alphanumérique | Non | Code de l’espèce de l'arbre, à trois lettre
 Etat | Numérique | Non | Code d'état de l'arbre conforme à ceux utilisés   par la Direction des inventaires forestiers du Québec (voir Annexe 2).
 DHPcm | Numérique | Non | Diamètre de l'arbre à 1,3 m de hauteur, exprimé   en centimètres.
 Nombre | Numérique | Non | Nombre d'arbres dans la placette représentés par   la ligne dans le cas où les données d'entrée sont sous la forme d'une table   de peuplement. Si la superficie de la placette est différente de 400 m2,   le nombre doit être mis à l’échelle d’une placette de 400 m2 (ex. dans   une placette de 200m2 chaque arbre représente 2 arbres dans une   placette de 400m2 la colonne Nombre devra être multipliée par 2). .
-Veg_Pot | Alphanumérique | Non | Code de la végétation potentielle à 3 caractères   conforme à la classification écologique québécoise.
 OrigTreeID | Numérique | Oui | Numéro d’arbre. Ce numéro doit être unique pour   chaque arbre d’une placette.
 Ptot | Numérique | Oui | Précipitations annuelles totales (mm).
 Tmoy | Numérique | Oui | Température annuelle moyenne (°C).
