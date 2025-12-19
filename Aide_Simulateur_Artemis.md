@@ -36,12 +36,11 @@ L’utilisation du simulateur nécessite qu’on lui fournisse des données d’
 
 Nom de la colonne | Type | Peut être laissé vide | Description|
 -- | -- | -- | -- |
-Strate | Alphanumérique | Oui | Identifiant de la strate, un regroupement de   placettes partageant des caractéristiques communes.
 PlacetteID | Alphanumérique | Non | Identifiant unique d’une placette contenant des   arbres.
+OrigTreeID | Numérique | Oui | Numéro d’arbre. Ce numéro doit être unique pour   chaque arbre d’une placette.
 Latitude | Numérique | Non | Latitude de la placette en degrés décimaux. La   latitude doit être située sur le territoire québécois.
 Longitude | Numérique | Non | Longitude de la placette en degrés décimaux. La   longitude doit être située sur le territoire québécois.
 Altitude | Numérique | Non | Altitude de la placette en mètres.
-NoArbre | Numérique | Non | Numéro unique à chaque arbre d'une placette.
 Sdom_Bio | Alphanumérique | Non | Sous-domaine bioclimatique de la classification   écologique du Québec dans lequel se trouve la placette. Le sous-domaine est   un code qui juxtapose sans espace le numéro du domaine bioclimatique et la   région est ou ouest (ex. « 5EST »).
 Reg_Eco | Alphanumérique | Non | Code de la région écologique dans laquelle se   trouve la placette échantillon (ex. « 5c »).
 Veg_Pot | Alphanumérique | Non | Code de végétation potentielle dans laquelle se trouve la placette.
@@ -51,7 +50,6 @@ Espece | Alphanumérique | Non | Code de l’espèce de l'arbre, à trois lettre
 Etat | Numérique | Non | Code d'état de l'arbre conforme à ceux utilisés   par la Direction des inventaires forestiers du Québec (voir Annexe 2).
 DHPcm | Numérique | Non | Diamètre de l'arbre à 1,3 m de hauteur, exprimé   en centimètres.
 Nombre | Numérique | Non | Nombre d'arbres dans la placette représentés par   la ligne dans le cas où les données d'entrée sont sous la forme d'une table   de peuplement. Si la superficie de la placette est différente de 400 m2,   le nombre doit être mis à l’échelle d’une placette de 400 m2 (ex. dans   une placette de 200m2 chaque arbre représente 2 arbres dans une   placette de 400m2 la colonne Nombre devra être multipliée par 2). .
-OrigTreeID | Numérique | Oui | Numéro d’arbre. Ce numéro doit être unique pour   chaque arbre d’une placette.
 Ptot | Numérique | Oui | Précipitations annuelles totales (mm).
 Tmoy | Numérique | Oui | Température annuelle moyenne (°C).
 cec_015cm | Numérique | Oui | Capacité d’échange cationique de l’horizon 5 à 15   cm estimé à partir de la carte des propriétés des sols du Québec. https://www.donneesquebec.ca/recherche/dataset/siigsol-100m-carte-des-proprietes-du-sol
