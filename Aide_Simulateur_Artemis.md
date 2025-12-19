@@ -44,6 +44,7 @@ Altitude | Numérique | Non | Altitude de la placette en mètres.
 NoArbre | Numérique | Non | Numéro unique à chaque arbre d'une placette.
 Sdom_Bio | Alphanumérique | Non | Sous-domaine bioclimatique de la classification   écologique du Québec dans lequel se trouve la placette. Le sous-domaine est   un code qui juxtapose sans espace le numéro du domaine bioclimatique et la   région est ou ouest (ex. « 5EST »).
 Reg_Eco | Alphanumérique | Non | Code de la région écologique dans laquelle se   trouve la placette échantillon (ex. « 5c »).
+Veg_Pot | Alphanumérique | Non | Code de végétation potentielle dans laquelle se trouve la placette.
 Type_Eco | Alphanumérique | Non | Code de type écologique de la placette.
 Cl_Drai | Numérique | Non | Code à deux chiffres indiquant la classe de   drainage de la placette conforme à celui utilisé par la Direction des   inventaires forestiers du Québec (ex. 31).
 Espece | Alphanumérique | Non | Code de l’espèce de l'arbre, à trois lettres,   identique à celui utilisé par la Direction des inventaires forestiers du   Québec (Annexe1).
