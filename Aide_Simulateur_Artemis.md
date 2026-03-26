@@ -78,7 +78,7 @@ Si on sélectionne l’option « Simuler les données climatiques », la simulat
 
 **d.** Le bouton « Simuler les données climatiques » permet de lancer la simulation.
 
-**Une fois la simulation des données climatiques terminée, une fenêtre permettant de télécharger les fichiers de données climatiques annuelles et mensuelles apparaît (Figure 3).**
+**Une fois la simulation des données climatiques terminée, une fenêtre permettant de télécharger les fichiers de données climatiques annuelles et mensuelles apparaît (Figure 3). Le téléchargement des données climatique permet de conserver les résultats des simulations pour leur utilisation ultérieures. Si l'utilisateur sélectionne le bouton "Suivant" sans télécharger les données climatiques, celle-ci demeurent en mémoire et peuvent être utilisées pour la simulation courante mais elles seront perdues à la fin de la simulation.**
 
 
 
