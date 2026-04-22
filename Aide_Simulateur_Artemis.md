@@ -144,7 +144,9 @@ La couverture temporelle des variables climatiques doit couvrir la période de s
 Suite à la simulation des données climatiques, à l’importation des données climatiques ou au choix de simuler sans données climatiques une fenêtre demandant si on veut effectuer une simulation apparaît. Si l’Utilisateur sélectionne « Oui », il sera dirigé vers le menu permettant de sélectionner les paramètres de simulation (Figure 5 et Figure 6). Si l’option « Non » est sélectionné, l’utilisateur retournera à l’étape de la sélection de données.
 
 
-![Figure 5](https://github.com/user-attachments/assets/76f4b5e1-cde9-4a20-843f-cba43c17bb5d)
+
+<img width="700" height="500" alt="Figure 5" src="https://github.com/user-attachments/assets/baf6ae3f-3a54-4484-a304-0217e16924c0" />
+
 
 **Figure 5 Menu des paramètres de simulation**
 
