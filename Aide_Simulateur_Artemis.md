@@ -156,7 +156,7 @@ Suite à la simulation des données climatiques, à l’importation des données
 
 **c.** Il est possible d’utiliser différents modules d’accroissement pour effectuer les simulations avec l’application R du simulateur Artémis. Les équations de Wang et al. (2023), D’Orangeville et al. (2018) et Fortin (2026) ne sont disponible seulement que si on a préalablement fourni ou simulé les données climatiques. L’équation Original utilise le module d’accroissement d’Artémis 2014 (Power 2021).
 
-**d.** Comme pour le module d’accroissement, il est possible d’utiliser le module de mortalité basé sur les équations de Power (2025) si des données climatiques ont été fournie ou simulées. Si le module de mortalité original est sélectionné c’est alors le module de mortalité d’Artémis 2014 qui est appliqué (Power 2021).
+**d.** Comme pour le module d’accroissement, il est possible d’utiliser le module de mortalité basé sur les équations de Power (2025) ou de Power (2026) si des données climatiques ont été fournie ou simulées. Les équations de Power 2026 couvrent la vaste majorité des essences commerciales au Québec et se base sur des données du Canada et des États-Unis. Si le module de mortalité original est sélectionné c’est alors le module de mortalité d’Artémis 2014 qui est appliqué (Power 2021).
 
 
 
@@ -240,6 +240,8 @@ Lorsque la simulation est terminée, la page des résultats de la simulation s'a
 **Havreljuk, F., F. Guillemette, I. Auger et S. Bédard.** (soumis). Modèles régionalisés de répartition des volumes par classes de qualité des billes pour l’érable à sucre et le bouleau jaune. Gouvernement du Québec, Direction de la recherche forestière. Note de recherche forestière. 
 
 **Havreljuk, F., S. Bédard, F. Guillemette, et J. DeBlois.** 2015. Predicting log grade volumes in northern hardwood stands of southern Quebec. ISCHP 2015: 5th International Scientific Conference on Hardwood Processing. Quebec City, Canada, p. 107-114.
+
+**Power, H., I. Auger, M.-C. Lambert, M. Fortin, M. Bouchard et L. D'Orangeville.** 2026 - En préparation.
 
 **Power, H., I. Auger, M.-C. Lambert, M. Fortin et M. Bouchard.** 2025. The effect of ontogeny, competition, site and climate on background mortality for trees of nine species in Canadian boreal forest. Can. J. For. Res. 55:1-15.
 
