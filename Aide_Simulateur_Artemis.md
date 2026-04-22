@@ -105,7 +105,8 @@ Si on sélectionne « Fournir les données climatiques » (Figure 1-c) on doit f
 | DD | Somme annuelle des degrés jours au-dessus du seuil de 5 degrés Celsius.|
 | CMI | Climate moisture index calculé comme la somme des précipitations des mois de mai à septembre inclus, moins la somme l’évapotranspiration potentielle pour ces mêmes cinq mois. La variable est présentée en **mm**.|
 | CMIcm | Climate moisture index calculé comme la moyenne des différnces entre les précipitations et l’évapotranspiration potentielle pour les mois de juin à août. La variable est présentée en **cm**.|
-| VPD | La moyenne du déficit de pression vapeur pour les mois de juin à août. La variable est présentée en **hPA**|
+| UtilVPD | La moyenne du déficit de pression vapeur pour les mois de juin à août. La variable est présentée en **hPA**|
+| TotalVPD | La moyenne du déficit de pression vapeur pour les jours où la température minimal et la température maximale dépasse 0. La variable est présentée en **hPA**|
 
 **Tableau 2.** Liste des variables climatiques des fichiers climat mensuel.
 
