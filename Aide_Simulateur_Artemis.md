@@ -77,7 +77,7 @@ L’application d’Artémis peut utiliser des modules d’accroissement en diam
 ## **Simulation des données climatiques**
 Si on sélectionne l’option « Simuler les données climatiques », les données sont récupérées à partir d'une couche matricielle de 4km2 et sont basées sur des simulation du logiciel Biosim. Une interface permettant de régler les paramètres de la simulation apparaît (Figure 3). Les simulation à la base de la couche matricielle ont été effectuées avec 3 modèles de circulation générale avec 50 répétitions de chacun des modèles. La prévision médiane des 150 simulations a été retenue. Les simulations ont été effectuées selon les scénarios CMIP6. 
 
-<img width="3188" height="2431" alt="Figure 3 2026" src="https://github.com/user-attachments/assets/32c1e383-61f3-486e-9db2-4446eeef8b72" />
+<img width="1000" height="750" alt="Figure 3 2026" src="https://github.com/user-attachments/assets/32c1e383-61f3-486e-9db2-4446eeef8b72" />
 **Figure 3 Simulation des données climatiques.**
 
 La fenètre de configuration de la simulation des données climatiquue (encadré rouge figure 3) demande de d'abord fixer le nombre d'années de simulations. Le nombre d'années doit être un multiple de 10 puisque Artémis fonctionne en pas de simulation de 10 ans. Le nombre d'années de simulation des données climatiques ne doit pas être inférieur au nombre d'années de simulation de croissance qui seront par la suite effectuées (voir section simulation de croissance). L'utilisateur doit également choisir un scénario d'évolution du climat (SSP245 ou SSP370). Lorsque les paramètre de la simulation des données climatiques sont ajustés, l'utilisateur lance la simulation en cliquant sur le bouton "Simuler les données climatiques".
