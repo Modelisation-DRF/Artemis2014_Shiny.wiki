@@ -77,17 +77,10 @@ L’application d’Artémis peut utiliser des modules d’accroissement en diam
 ## **Simulation des données climatiques**
 Si on sélectionne l’option « Simuler les données climatiques », les données sont récupérées à partir d'une couche matricielle de 4km2 et sont basées sur des simulation du logiciel Biosim. Une interface permettant de régler les paramètres de la simulation apparaît (Figure 3). Les simulation à la base de la couche matricielle ont été effectuées avec 3 modèles de circulation générale avec 50 répétitions de chacun des modèles. La prévision médiane des 150 simulations a été retenue. Les simulations ont été effectuées selon les scénarios CMIP6. 
 
-<img width="925" height="707" alt="Figure 3 2026" src="https://github.com/user-attachments/assets/8f8b5b45-d03a-4c88-a894-1f74122a52cc" />
-
+<img width="3188" height="2431" alt="Figure 3 2026" src="https://github.com/user-attachments/assets/32c1e383-61f3-486e-9db2-4446eeef8b72" />
 **Figure 3 Simulation des données climatiques.**
 
-**a.** Année de départ de la simulation. Ce champ permet de moduler l’année de départ de la simulation.
-
-**b.** L’utilisateur doit entrer le nombre d’années qui sera couvert par la simulation climatique. Cette valeur doit être un multiple de 10. Le nombre d’années des simulations climatiques définira par la suite le nombre d’années de simulation de croissance. Si la couverture temporelle des simulations climatique dépasse 2100, les données climatiques seront simulées jusqu’en 2100. Pour les années de simulation de croissance dépassant 2100, le climat de la dernière décennie de simulation de données climatiques (2091-2100) sera reproduit pour les années subséquentes de la simulation.
-
-**c.** Un scénario d’évolution du climat doit être sélectionné. Les deux choix disponibles sont les scénarios RCP 4,5 (Scénario moyen) et le scénario RCP 8,5 (scénario pessimiste).
-
-**d.** Le bouton « Simuler les données climatiques » permet de lancer la simulation.
+La fenètre de configuration de la simulation des données climatiquue (encadré rouge figure 3) demande de d'abord fixer le nombre d'années de simulations. Le nombre d'années doit être un multiple de 10 puisque Artémis fonctionne en pas de simulation de 10 ans. Le nombre d'années de simulation des données climatiques ne doit pas être inférieur au nombre d'années de simulation de croissance qui seront par la suite effectuées (voir section simulation de croissance). L'utilisateur doit également choisir un scénario d'évolution du climat (SSP245 ou SSP370). Lorsque les paramètre de la simulation des données climatiques sont ajustés, l'utilisateur lance la simulation en cliquant sur le bouton "Simuler les données climatiques".
 
 **Une fois la simulation des données climatiques terminée, une fenêtre permettant de télécharger les fichiers de données climatiques annuelles et mensuelles apparaît (Figure 3). Le téléchargement des données climatique permet de conserver les résultats des simulations pour leur utilisation ultérieures. Si l'utilisateur sélectionne le bouton "Suivant" sans télécharger les données climatiques, celle-ci demeurent en mémoire et peuvent être utilisées pour la simulation courante mais elles seront perdues à la fin de la simulation.**
 
