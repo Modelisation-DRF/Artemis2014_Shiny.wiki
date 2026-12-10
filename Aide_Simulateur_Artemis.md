@@ -15,24 +15,36 @@ Le simulateur Artémis-2014 est un simulateur de croissance à l’échelle de l
  
 > Fortin, M. et L. Langevin, 2010. ARTÉMIS-2009 : un modèle de croissance basé sur une approche par tiges individuelles pour les forêts du Québec. Gouvernement du Québec, ministère des Ressources naturelles et de la Faune, Direction de la recherche forestière. Mémoire de recherche forestière no 156. 68 p.
 
-# **Initialisation du modèle**
-L’interface de l’application est représentée à la figure 1.
-Chacune des sections de cette interface est décrite par la suite.
+# **Section Acceuil de l'application**
 
 
-![Figure 1](https://github.com/user-attachments/assets/05bffc20-a14b-4bd7-96db-f4906595f5b8)
+<img width="1000" height="750" alt="Figure 1 2026" src="https://github.com/user-attachments/assets/e029108b-861b-496a-9a9a-23beedd407f3" />
+
+
 
 **Figure 1 Interface d'acceuil de l'application**
 
-**a.** Menu déroulant
+**a.** Choix d'onglets "Acceuil" et "Données"
 
-En cliquant sur l’icône du menu déroulant situé en haut de l’interface graphique de l’application l’utilisateur à accès à un menu lui permettant de choisir entre la section « Données » qui permet d’importer des données et d’effectuer des simulations et la section « À propos » donnant de l’information sur le simulateur
+En cliquant sur l'onglet "Acceuil", on accède à la page des description de l'application ainsi qu'au lien pour télécharger la documentation ou des exemple de dopnnées d'inventaire forestier ou de données climatiques. Si on clique sur l'onglet "Données" on accède au menu permetant de charger des données dans l'application et par la suite de faire des simulations.
 
-**b.** Données d’inventaire de départ
+**b.** Lien pour accèder à la documentation de l'application
 
-L’utilisation du simulateur nécessite qu’on lui fournisse des données d’inventaire de départ. Ces données doivent être fournies dans un fichier de format csv **dont le caractère de délimitation est le point-virgule (;)**. La sélection du fichier se fait en cliquant sur le bouton **« Parcourir » (Figure 1-b)**. Les données d’inventaire doivent prendre la forme d’une liste d’arbres regroupés au sein de **placettes échantillon de 400m2 de superficie**. Si les données proviennent de placettes de dimensions différentes, les valeurs inscrites dans le champ « Nombre » devront être ajustées en conséquence. Chaque ligne inclut l’information spécifique à un arbre ou à un groupe d’arbres partageant les mêmes caractéristiques. Les arbres recensés dans le fichier doivent avoir plus de 9,0 cm de diamètre à hauteur de poitrine. Le fichier doit comprendre chacune des colonnes présentées au **Tableau 1**. Le nom des colonnes doit être respecté (non sensible à la casse), mais pas l’ordre de celles-ci. Si les données de certaines colonnes ne sont pas disponibles, on doit laisser la colonne vide ou y inscrire la valeur « NA ».
+**c.** Lien pour télécharger des exemple de données forestières et de données climatiques pour utiliser l'application
 
-**Tableau 1. Liste des colonnes du fichier d’inventaire de départ.**
+# **Section Données de l'application**
+
+
+
+<img width="1000" height="750" alt="Figure 2 2026" src="https://github.com/user-attachments/assets/e1032956-e402-4edc-bd27-45b2c007a811" />
+
+**Figure 2 Section téléchargement des données**
+
+**a.** Importation des données d’inventaire forestier
+
+L’utilisation du simulateur nécessite qu’on lui fournisse des données d’inventaire forestier de départ. Ces données doivent être fournies dans un fichier de format csv **dont le caractère de délimitation est le point-virgule (;)**. La sélection du fichier se fait en cliquant sur le bouton **« Parcourir » (Figure 2-a)**. Les données d’inventaire doivent prendre la forme d’une liste d’arbres regroupés au sein de **placettes échantillon de 400m2 de superficie**. Si les données proviennent de placettes de dimensions différentes, les valeurs inscrites dans le champ « Nombre » devront être ajustées en conséquence. Chaque ligne inclut l’information spécifique à un arbre ou à un groupe d’arbres partageant les mêmes caractéristiques. Les arbres recensés dans le fichier doivent avoir plus de 9,0 cm de diamètre à hauteur de poitrine (1,3 m). Le fichier doit comprendre chacune des colonnes présentées au **Tableau 1**. Le nom des colonnes doit être respecté (non sensible à la casse), mais leur ordre peut être différent. Si les données de certaines colonnes ne sont pas disponibles, on doit laisser la colonne vide ou y inscrire la valeur « NA ».
+
+**Tableau 1. Liste des colonnes du fichier d’inventaire forestier de départ.**
 
 Nom de la colonne | Type | Peut être laissé vide | Description|
 -- | -- | -- | -- |
@@ -60,15 +72,14 @@ Age_moy | Numérique | Oui | Age moyen des arbres dominants et codominant de   l
 
 
 # **Données climatiques**
-L’application R d’Artémis peut utiliser des modules d’accroissement en diamètre et de mortalité sensibles au climat. L’utilisation de ces modules demande des données climatiques détaillées et des projections de l’évolution de ces données dans le temps qui ne sont pas nécessaires lorsque l’on utilise la version de base du modèle. Deux options s’offrent à l’utilisateur pour fournir des données climatiques. Il peut soit laisser l’application simuler les données ou fournir un fichier de données climatiques annuelles et un fichier de données climatiques mensuelles. 
+L’application d’Artémis peut utiliser des modules d’accroissement en diamètre et de mortalité sensibles au climat. L’utilisation de ces modules demande des données climatiques détaillées et des projections de l’évolution de ces données dans le temps. Ces informations ne sont pas nécessaires lorsque l’on utilise la version de base du modèle. Deux options s’offrent à l’utilisateur il peut soit laisser l’application simuler les données ou fournir un fichier de données climatiques annuelles et un fichier de données climatiques mensuelles (Figure 2 b). 
 
 ## **Simulation des données climatiques**
-Si on sélectionne l’option « Simuler les données climatiques », la simulation est effectuée à l’aide de l’API web BioSim https://github.com/RNCan/BioSimClient_R. Une interface permettant de régler les paramètres de la simulation apparaît (Figure 2). **Les simulations sont basées sur le modèle climatique RCM4 avec 30 répétitions. Les simulations climatiques peuvent être longues et prennent entre 30 et 50 secondes par placettes.**. 
+Si on sélectionne l’option « Simuler les données climatiques », les données sont récupérées à partir d'une couche matricielle de 4km2 et sont basées sur des simulation du logiciel Biosim. Une interface permettant de régler les paramètres de la simulation apparaît (Figure 3). Les simulation à la base de la couche matricielle ont été effectuées avec 3 modèles de circulation générale avec 50 répétitions de chacun des modèles. La prévision médiane des 150 simulations a été retenue. Les simulations ont été effectuées selon les scénarios CMIP6. 
 
+<img width="925" height="707" alt="Figure 3 2026" src="https://github.com/user-attachments/assets/8f8b5b45-d03a-4c88-a894-1f74122a52cc" />
 
-![Figure 2](https://github.com/user-attachments/assets/e69dfb2e-f55a-49a9-99b9-d66695e92d2e)
-
-**Figure 2 Simulation des données climatiques.**
+**Figure 3 Simulation des données climatiques.**
 
 **a.** Année de départ de la simulation. Ce champ permet de moduler l’année de départ de la simulation.
 
