@@ -78,70 +78,60 @@ L’application d’Artémis peut utiliser des modules d’accroissement en diam
 Si on sélectionne l’option « Simuler les données climatiques », les données sont récupérées à partir d'une couche matricielle de 4km2 et sont basées sur des simulation du logiciel Biosim. Une interface permettant de régler les paramètres de la simulation apparaît (Figure 3). Les simulation à la base de la couche matricielle ont été effectuées avec 3 modèles de circulation générale avec 50 répétitions de chacun des modèles. La prévision médiane des 150 simulations a été retenue. Les simulations ont été effectuées selon les scénarios CMIP6. 
 
 <img width="1000" height="750" alt="Figure 3 2026" src="https://github.com/user-attachments/assets/32c1e383-61f3-486e-9db2-4446eeef8b72" />
+
 **Figure 3 Simulation des données climatiques.**
 
-La fenètre de configuration de la simulation des données climatiquue (encadré rouge figure 3) demande de d'abord fixer le nombre d'années de simulations. Le nombre d'années doit être un multiple de 10 puisque Artémis fonctionne en pas de simulation de 10 ans. Le nombre d'années de simulation des données climatiques ne doit pas être inférieur au nombre d'années de simulation de croissance qui seront par la suite effectuées (voir section simulation de croissance). L'utilisateur doit également choisir un scénario d'évolution du climat (SSP245 ou SSP370). Lorsque les paramètre de la simulation des données climatiques sont ajustés, l'utilisateur lance la simulation en cliquant sur le bouton "Simuler les données climatiques".
+La fenètre de configuration de la simulation des données climatiques (encadré rouge figure 3) demande de d'abord fixer le nombre d'années de simulations. Le nombre d'années doit être un multiple de 10 puisque Artémis fonctionne en pas de simulation de 10 ans. Le nombre d'années de simulation des données climatiques ne doit pas être inférieur au nombre d'années de simulation de croissance qui seront par la suite effectuées (voir section simulation de croissance). L'utilisateur doit également choisir un scénario d'évolution du climat (SSP245 ou SSP370). Lorsque les paramètres de la simulation des données climatiques sont ajustés, l'utilisateur lance la simulation en cliquant sur le bouton "Simuler les données climatiques".
 
-**Une fois la simulation des données climatiques terminée, une fenêtre permettant de télécharger les fichiers de données climatiques annuelles et mensuelles apparaît (Figure 3). Le téléchargement des données climatique permet de conserver les résultats des simulations pour leur utilisation ultérieures. Si l'utilisateur sélectionne le bouton "Suivant" sans télécharger les données climatiques, celle-ci demeurent en mémoire et peuvent être utilisées pour la simulation courante mais elles seront perdues à la fin de la simulation.**
+Une fois la simulation des données climatiques terminée, une fenêtre permettant de télécharger le fichier de données climatiques apparaît (Figure 4). Le téléchargement des données climatique permet de conserver les résultats pour leur utilisation ultérieures. Si l'utilisateur sélectionne le bouton "Suivant" sans télécharger les données climatiques, celle-ci demeurent en mémoire et peuvent être utilisées pour la simulation courante mais elles seront perdues à la fin de la simulation.
 
 
 
-![Figure 3](https://github.com/user-attachments/assets/32bac8b8-6d05-40b1-b2ee-7edf5a513935)
 
-**Figure 3 Fenêtre de téléchargement des données climatiques.**
+<img width="480" height="524" alt="Figure 4 2026" src="https://github.com/user-attachments/assets/12f08ebd-c436-4dd2-a17c-41c5f3def979" />
+
+
+
+**Figure 4 Fenêtre de téléchargement des données climatiques**
 
 ## **Importation des données climatiques**
-Si on sélectionne « Fournir les données climatiques » (Figure 1-c) on doit fournir un fichier de données climatiques annuelles et un fichier de données climatiques mensuelles (Figure 4). Les variables à être inclues sont présentées au tableau 2 et au tableau 3.
+Si on sélectionne « Fournir les données climatiques » (Figure 2-b) on doit fournir un fichier de données climatiques  (Figure 4) en spécifiant le scénario CMIP6 auquel se rapporte les données. Les variables à être inclues sont présentées au tableau 2.
 
 
-**Tableau 2.** Liste des variables climatiques des fichiers climat annuel.
+**Tableau 2.** Liste des variables climatiques du fichiers climat.
 
 | **Variable** | **Description** |
 |--------------|-----------------|
-| PlacetteID | Identifiant unique de placette. Pour chacun des identifiants de placette présent dans le fichier de données (tableau 1), une ligne avec le même identifiant doit être présent dans le fichier climat annuel.|
-| rcp |  Type de scénario climatique simulé soit RCP45 pour rcp 4.5 et RCP 85 pour rcp 8.5.|
+| PlacetteID | Identifiant unique de placette. Pour chacun des identifiants de placette présent dans le fichier de données (tableau 1), une ligne avec le même identifiant doit être présent dans le fichier climat annuel |
 | Année | Année pour laquelle les valeurs climatiques sont rapportées. Pour chaque année, le climat doit couvrir l’entièreté de la période de simulation.|
-| FFP | Le nombre maximal de jours consécutif sans gels observés dans l’année.|
-| PTot | Précipitation totale annuelles en mm |
+| SSP |  Type de scénario climatique simulé soit SSP245 ou SSP370 |
+| Aridity | Indice d’aridité composé de la somme des différences mensuelles entre l’évapotranspiration potentielle et les précipitations (mm) |
+| CMI | Climate moisture index calculé comme la somme des précipitations des mois de mai à septembre inclus, moins la somme l’évapotranspiration potentielle pour ces mêmes cinq mois (mm)|
+| CMIcm | Climate moisture index calculé comme la moyenne des différnces entre les précipitations et l’évapotranspiration potentielle pour les mois de juin à août (cm)|
+| DD | Somme annuelle des degrés jours au-dessus du seuil de 5 degrés Celsius |
+| FFP | Le nombre maximal de jours consécutif sans gels observés dans l’année |
+| MSP | Somme des précipitations allant du mois de mai à septembre inclusivement en (mm) |
+| Max_ST | Température maximale moyenne pour les mois de mai à septembre inclusivement (Degrés Celsius) |
+| Min_WT | Température minimale moyenne pour les mois de janvier à mars inclusivement (Degrés Celsius) |
+| PAS | Somme des précipitations pour les mois de janvier à mars inclusivement (mm) |
+| PTot | Somme des précipitation totale annuelles en mm |
+| PUtile | Somme des précipitations des mois de juin à août inclusivement (mm) |
 | TMoy | Température annuelle moyenne (Degrés Celsius)|
-| Tmax_yr | Moyenne annuelle de la température maximale|
-| Aridity | Indice d’aridité composé de la somme des différences mensuelles entre l’évapotranspiration potentielle et les précipitations. La variable est exprimée en millimètres.|
-| DD | Somme annuelle des degrés jours au-dessus du seuil de 5 degrés Celsius.|
-| CMI | Climate moisture index calculé comme la somme des précipitations des mois de mai à septembre inclus, moins la somme l’évapotranspiration potentielle pour ces mêmes cinq mois. La variable est présentée en **mm**.|
-| CMIcm | Climate moisture index calculé comme la moyenne des différnces entre les précipitations et l’évapotranspiration potentielle pour les mois de juin à août. La variable est présentée en **cm**.|
-| UtilVPD | La moyenne du déficit de pression vapeur pour les mois de juin à août. La variable est présentée en **hPA**|
-| TotalVPD | La moyenne du déficit de pression vapeur pour les jours où la température minimal et la température maximale dépasse 0. La variable est présentée en **hPA**|
+| TSummer | Température moyenne des mois de mai à septembre inclusivement (Degrés Celsius) |
+| TMaxUtil | Température maximale moyenne des mois de juin à août inclusivement (Degrés Celsius) |
+| Tmax_yr | Moyenne annuelle de la température maximale (Degrés Celsius) |
+| TotalVPD | La moyenne du déficit de pression vapeur pour les jours où la température minimal et la température maximale dépasse 0 (hPA) |
+| UtilVPD | La moyenne du déficit de pression vapeur pour les mois de juin à août (hPA) |
 
-**Tableau 2.** Liste des variables climatiques des fichiers climat mensuel.
-
-| **Variable** | **Description** |
-|--------------|-----------------|
-| PlacetteID | Identifiant unique de placette. Pour chacun des identifiants de placette présent dans le fichier de données (tableau 1), une ligne avec le même identifiant doit être présent dans le fichier climat annuel.|
-| rcp |  Type de scénario climatique simulé soit RCP45 pour rcp 4.5 et RCP 85 pour rcp 8.5.|
-| Année | Année pour laquelle les valeurs climatiques sont rapportées. Pour chaque année, le climat doit couvrir l’entièreté de la période de simulation.|
-| Mois | Chiffre de 1 à 12 identifiants le mois pour lequel est présenté les données.|
-| Tmin | Température minimal mensuelle moyenne.|
-| Tmax | Température maximale mensuelle moyenne.|
-| PTot | Somme des précipitations mensuelles en mm.|
-
-Lorsque l'option "Fournir les données climatiques est sélectionné (Figure 1-c), l'onglet d'importation des données climatiques apparaît (Figure 4)
+Lorsque l'option "Fournir les données climatiques est sélectionné (Figure 1-c), l'onglet d'importation des données climatiques apparaît (Figure 5). La couverture temporelle des variables climatiques doit couvrir la période de simulation désirée. Par la suite l’horizon de la simulation sera automatiquement ajusté au nombre d’années pour lesquelles la simulation climatique a été effectuée.
 
 
 
-![Figure4](https://github.com/user-attachments/assets/d812464e-6c4c-4f92-9bac-3d52c74261fc)
 
-**Figure 4. Onglet d’importation des données climatiques.**
+<img width="1000" height="750" alt="Figure 5 2026" src="https://github.com/user-attachments/assets/768c3db4-6687-475a-82b4-400c4e300fc2" />
 
-**a.** Bouton pour importer les fichiers de données climatiques annuelles.
 
-**b.** Bouton pour importer le fichier de climat mensuel.
-
-**c.** Un scénario d’évolution du climat doit être sélectionné. Les deux choix disponibles sont les scénarios RCP 4,5 (Scénario moyen) et le scénario RCP 8,5 (scénario pessimiste). Il est important que le scénario sélectionné soit présent sous la colonne rcp des deux fichiers climatiques fournis. Si les scénarios sélectionnés n’est pas présent sous le champ rcp des données climatique, une erreur surviendra lors de la simulation de croissance.
-
-**d.** Le bouton « Simuler les données climatiques » permet de lancer la simulation.
-
-La couverture temporelle des variables climatiques doit couvrir la période de simulation désirée. Par la suite l’horizon de la simulation sera automatiquement ajusté au nombre d’années pour lesquelles la simulation climatique a été effectuée.
-
+**Figure 5. Onglet d’importation des données climatiques.**
 
 # **Simulations de croissance**
 
