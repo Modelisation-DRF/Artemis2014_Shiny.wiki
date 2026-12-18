@@ -135,33 +135,29 @@ Lorsque l'option "Fournir les données climatiques est sélectionné (Figure 1-c
 
 # **Simulations de croissance**
 
-Suite à la simulation des données climatiques, à l’importation des données climatiques ou au choix de simuler sans données climatiques une fenêtre demandant si on veut effectuer une simulation apparaît. Si l’Utilisateur sélectionne « Oui », il sera dirigé vers le menu permettant de sélectionner les paramètres de simulation (Figure 5 et Figure 6). Si l’option « Non » est sélectionné, l’utilisateur retournera à l’étape de la sélection de données.
+Suite à la simulation des données climatiques, à l’importation des données climatiques ou au choix de simuler sans données climatiques l'utilisateur est dirigé vers le menu permettant de sélectionner les paramètres de simulation (Figure 6). 
 
 
 
-<img width="700" height="500" alt="Figure 5" src="https://github.com/user-attachments/assets/baf6ae3f-3a54-4484-a304-0217e16924c0" />
+
+<img width="1000" height="750" alt="Figure 6 2026" src="https://github.com/user-attachments/assets/f5e976fe-9c2e-46b3-94ef-171d7c1d37bf" />
 
 
-**Figure 5 Menu des paramètres de simulation**
+**Figure 6 Menu des paramètres de simulation**
 
 **a.** Bouton permettant d’utiliser l’option d’ajustement des paramètres de recrutement. Cette option permet d’utiliser des paramètres de recrutement ajusté pour mieux représenter l’apport du hêtre à long terme. Cette option fonctionne sur les végétations potentielles FE2 et FE3. Pour plus d’information on peut consulter Bilodeau-Gauthier et al. (2021).
 
-**b.** Lorsqu’une coupe partielle a été réalisée dans le peuplement depuis moins de 10 ans, l’utilisateur devrait sélectionner cette option. Cette fonctionnalité permet d’informer le modèle qu’une coupe a récemment été effectuée. Les premières années de simulations seront alors affectées pour tenir compte de la période d’adaptation du peuplement aux nouvelles conditions de croissance.
+**b.** Lorsqu’une coupe partielle a été réalisée dans le peuplement depuis moins de 10 ans, l’utilisateur devrait sélectionner cette option. Cette fonctionnalité permet d’informer le modèle qu’une coupe a récemment été effectuée. Les premières années de simulation seront alors ajustées pour tenir compte de la période d’adaptation du peuplement aux nouvelles conditions de croissance.
 
-**c.** Il est possible d’utiliser différents modules d’accroissement pour effectuer les simulations avec l’application R du simulateur Artémis. Les équations de Wang et al. (2023), D’Orangeville et al. (2018) et Fortin (2026) ne sont disponible seulement que si on a préalablement fourni ou simulé les données climatiques. L’équation Original utilise le module d’accroissement d’Artémis 2014 (Power 2021).
+**c.** L'option maladie corticale du hêtre permet d'ajuster la mortalité des hêtres à grandes feuille pour tenir compte de la présence de maladie  corticale dans le peuplement. Pour plus d'informations on peut consulter Guillemette et al. (2020). 
 
-**d.** Comme pour le module d’accroissement, il est possible d’utiliser le module de mortalité basé sur les équations de Power (2025) ou de Power (2026) si des données climatiques ont été fournie ou simulées. Les équations de Power 2026 couvrent la vaste majorité des essences commerciales au Québec et se base sur des données du Canada et des États-Unis. Si le module de mortalité original est sélectionné c’est alors le module de mortalité d’Artémis 2014 qui est appliqué (Power 2021).
+**d.** Il est possible d’utiliser différents modules d’accroissement pour effectuer les simulations avec l’application R du simulateur Artémis. Les équations de Wang et al. (2023), D’Orangeville et al. (2018) et Fortin (2026) ne sont disponible seulement que si on a préalablement fourni ou simulé les données climatiques. L’équation Original utilise le module d’accroissement d’Artémis 2014 (Power 2021).
 
+**e.** Comme pour le module d’accroissement, il est possible d’utiliser le module de mortalité basé sur les équations de Power (2025) ou de Power (2026) si des données climatiques ont été fournie ou simulées. Les équations de Power 2026 couvrent la vaste majorité des essences commerciales au Québec et se base sur des données du Canada et des États-Unis. Si le module de mortalité original est sélectionné c’est alors le module de mortalité d’Artémis 2014 qui est appliqué (Power 2021).
 
+**f.** Le nombre d’années de simulation peut être ajusté par l’utilisateur. Le nombre d’années doit être un multiple de 10 puisque les simulations d’Artémis se font par pas de 10 ans. Lorsque que l’on effectue préalablement une simulation des données climatiques, le nombre d’années de simulation est ajusté automatiquement au nombre d’années de la simulation climatique.
 
-
-![Figure 6](https://github.com/user-attachments/assets/98997910-587a-4f33-93d0-515533cf45ea)
-
-**Figure 6 Menu des paramètres de simulation (suite)**
-
-**a.** Le nombre d’années de simulation peut être ajusté par l’utilisateur. Le nombre d’années doit être un multiple de 10 puisque les simulations d’Artémis se font par pas de 10 ans. Lorsque que l’on effectue préalablement une simulation des données climatiques, le nombre d’années de simulation est ajusté automatiquement au nombre d’années de la simulation climatique.
-
-**b.** On peut choisir d’effectuer la simulation avec un climat évolutif ou avec un climat constant. Cette option est seulement disponible lorsque l’on a préalablement simulé des données climatiques ou importée des simulations de données climatiques. Lorsque l’option évolution du climat est sélectionnée, le modèle utilisera le climat correspondant à la période calendaire de chaque pas de simulation. Lorsque ce n’est pas le cas, le climat moyen de la période 1991-2020 sera utilisé.
+**g.** On peut choisir d’effectuer la simulation avec un climat évolutif ou avec un climat constant. Cette option est seulement disponible lorsque l’on a préalablement simulé des données climatiques ou importée des simulations de données climatiques. Lorsque l’option évolution du climat est sélectionnée, le modèle utilisera le climat correspondant à la période calendaire de chaque pas de simulation. Lorsque ce n’est pas le cas, le climat moyen de la période 1991-2020 sera utilisé.
 
 ## **Traitements de coupe**
 
@@ -170,7 +166,7 @@ L’application R du simulateur Artémis permet de simuler des traitements de co
 
 
 
-![Image 7](https://github.com/user-attachments/assets/3de09d65-f317-43a4-a282-4fd498bcc959)
+<img width="500" height="600" alt="Figure 7 2026" src="https://github.com/user-attachments/assets/1a4ec57c-dc3a-4c0f-b029-ab482b1bedf6" />
 
 **Figure 7. Interface de modulation des traitements de coupe**
 
@@ -178,7 +174,7 @@ L’application R du simulateur Artémis permet de simuler des traitements de co
 
 **b.** Le type de coupe permet de sélectionner un algorithme de prélèvement afin d'effectuer la coupe. Les algorithme de prélèvement établissent une probabilité de prélèvement en fonction de l'espèce, la taille et le type de coupe effectué (Fortin 2014). Les types de coupes disponibles sont similaires à l'option "Coupes automatisées pour les forêts du Québec" disponible dans la version Capsis du modèle.
 
-**c.** L'application permet de moduler le prélèvement de l'algorithme pour diminuer ou augmenter la probabilité de prélèvement. L'optin modificateur simple permet d'entrer directement dans la case "Modificateur %" le facteur de modulation souhaité. Si le facteur est positif (ex. 50%), le prélèvement sera augmenté de 50% alors que si il est négatif (ex. -50%), il sera diminué de cette proportion. L'option Fichier permet d'importer un fichier où la modulation est spécifique à chacune des essences. Ce fichier doit être de format .csv ou .xls et contenir une colone "ess_ind" pour identifier l'essence sur l'aquelle la dodification doit être appliquée et une colone "modifier" qui est le % de modification. Les valeurs dans la colone "modifier" doivent se situer entre -80 et 160%. Si la valeur de la colone "modifier dépasse cette valeur, aucun modificateur sera appliqué.
+**c.** L'application permet de moduler le prélèvement de l'algorithme pour diminuer ou augmenter la probabilité de prélèvement. L'optin modificateur simple permet d'entrer directement dans la case "Modificateur %" le facteur de modulation souhaité. Si le facteur est positif (ex. 50%), le prélèvement sera augmenté de 50% alors que si il est négatif (ex. -50%), il sera diminué de cette proportion. L'option Fichier permet d'importer un fichier où la modulation est spécifique à chacune des essences. Ce fichier doit être de format .csv ou .xls et contenir une colonne "ess_ind" pour identifier l'essence sur l'aquelle la modification doit être appliquée et une colonne "modifier" qui est le % de modification. Les valeurs dans la colonne "modifier" doivent se situer entre -80 et 160%. Si la valeur de la colone "modifier dépasse cette valeur, aucun modificateur sera appliqué.
 
 **d.** Le bouton "Effacer toutes les coupes" permet de réinitialiser le module de coupe
 
@@ -191,35 +187,50 @@ L'application permet de simuler l'évolution des placettes échantillon en péri
 
 
 
-![Figure 8](https://github.com/user-attachments/assets/8e89bcf8-9ac0-4413-af53-5ca137266ba4)
+<img width="500" height="400" alt="Figure 8 2026" src="https://github.com/user-attachments/assets/89a059fe-21e1-4552-97d0-128df84dee24" />
 
 **Figure 8. Interface de modulation des traitements de coupe**
 
-**a.** Période de simulation à la quelle appliqué un effet de défoliation modéré à sévère de la tordeuse des bourgeons de l'épinette. Lorsque l'onsélectionne l'option "Défoliation TBE" Présent avec une décennie de simulation, le modèle appliquera cet effet à cette période. On peut une à la suite de l'autre appliquer des défoliations TBE à différentes decennies.
+**a.** Période de simulation à laquelle appliquée un effet de défoliation modéré à sévère de la tordeuse des bourgeons de l'épinette. Lorsque l'on sélectionne l'option "Présent" dans la case "Défoliation TBE", le modèle appliquera cet effet à la période sélectionnée. On peut appliquer des défoliations TBE à différentes périodes.
 
-**b.**  Le boutton "Effacer défoliation TBE" permet de réinitialiser les défoliation TBE et de revenir à un scénario d'évolution sans effet TBE.
+**b.**  Le boutton "Effacer défoliation TBE" permet de réinitialiser les défoliation TBE et de revenir à un scénario d'évolution sans défoliation TBE.
 
-**c.** La fenêtre de configuration actuelle TBE permet de visualiser quelles décennies se veront affecté par un effet de défoliation par la TBE.
+**c.** La fenêtre "Configuration actuelle TBE" permet de visualiser quelles décennies se veront affecté par un effet de défoliation par la TBE.
+
+Lorsque tous les paramètres de la simulation sont ajustés, on peut lancer la simulation en cliquant sur le bouton "Lancer la simulation"
+
 
 # Résultats de simulation
 
-Lorsque la simulation est terminée, la page des résultats de la simulation s'affiche (Figure 9).
+Lorsque la simulation est effectuée, une boîte résumant les résultats de la simulation s'affiche (Figure 9). Cette boîte synthétise l'ensmble des paramètres utilisés pour la simulation
 
 
 
-![Figure 9](https://github.com/user-attachments/assets/2bd80c2b-840d-41e1-b5bd-d0f03d8d5c19)
 
-**Figure 9. Résultats de simulation**
+<img width="477" height="552" alt="Figure 9 2026" src="https://github.com/user-attachments/assets/b18fca7d-f80f-471d-a6ff-77b62f1a2da9" />
 
-**a.** La fenêtre d'option de visualisation permet de sélectionner le groupe d'espèce, la variable et les placettes pour lesquelle on veut visualiser les résultats. Par défault, le groupe d'espèce "TOT" est sélectionné. Ce groupe représente la somme de tout les groupes d'espèces présents dans les simulations. Tous les groupes d'espèces présents dans les résultats de simulation peuvent être sélectionnés. Les variable que l'on peut sélectionner pour visualisation sont: la surface terrière marchande, le volume marchand brut, le diamètre moyen quadratique et le nombre de tiges marchande par hectare. Selon les vartiable sélectionnées le graphique affichés à la fenêtre "c" seront mis à jours.
+**Figure 9. Message de fin de simulation**
+
+Lorsque l'on clique sur le bouton "Suivant" de la boîte de résumé de la simulation, la page des résultats de simulation apparaît (Figure 10)
+
+
+<img width="1000" height="750" alt="Figure 10 2026" src="https://github.com/user-attachments/assets/74d92025-7a9a-4aec-82ae-24e6ed74fb4d" />
+
+
+
+**Figure 10. Fenêtre de visualisation des résultats de simulation**
+
+**a.** La fenêtre d'option de visualisation permet de sélectionner le groupe d'espèce, la variable et les placettes pour lesquelle on veut visualiser les résultats. Par défault, le groupe d'espèce "TOT" est sélectionné. Ce groupe représente la somme de tout les groupes d'espèces présents dans les simulations. Tous les groupes d'espèces présents dans les résultats de simulation peuvent être sélectionnés. Les variable que l'on peut sélectionner pour visualisation sont: la surface terrière marchande, le volume marchand brut, le diamètre moyen quadratique et le nombre de tiges marchande par hectare. Selon les vartiable sélectionnées le graphique affichés à la fenêtre "C" seront mis à jours. L'utilisateur peut également choisir les placettes à afficher sur le graphique.
 
 **b.** Le bas de la fenêtre "Option de visualisation" présente une sommaire des options de simulation choisies.
 
-**c.** la Fenêtre de visualisation permet de visualiser graphiquement les résultats de la simulation.
+**c.** la Fenêtre "Visualisation des résultats" permet de visualiser graphiquement les résultats de la simulation.
 
-**d.** Le bouton "Réinitialiser" permet d'effacer les résultats de simulation et de revenir à l'étape d'initilisation du modèle.
+**d.** La fenêtre "Exportation des résultats" permet d'exporter les résultats de simulation sous format .csv. Trois échelles d'exportation sont disponibles soit l'échelle de l'arbre où chaque ligne représente un arbre d'une placette à une étape de simulation, l'échelle de la placette où les arbres de chaque groupe d'espèce et de chaque placette sont sommés pour chaque période de simulation. Il est également possible de sélectionner la sortie à l'échelle du billon où chaque arbre de chaque placette à chaque étape de simulation est divisé en billons. Le billonnage des arbre d'essence feuillus nobles est effectué selon la classification de Petro et Calvert à l'aide des équation de Havreljuk et al. (2015) pour l'option DHP_Provincial ou de Havreljuk en préparation pour l'option "DHP_Régionalisé". Le billonnage des feuillus intolérants et des résineux est fait à l'aide du modèle Sybille (Schneider et al. 2013).
 
-**e.** La fenêtre "Exportation des résultats" permet d'exporter les résultats de simulation sous format .csv. Trois échelles d'exportation sont disponible soit l'échelle de l'arbre où chaque ligne représente un arbre d'une placette à une étape de simulation, l'échelle de la placette où les arbres de chaque groupe d'espèce et de chaque placette sont sommés pour chaque période de simulation. Il est également possible de sélectionner la sortie à l'échelle du billon où chaque arbre de chaque placette à chaque étape de simulation est divisé en billon. Le billonnage des arbre d'essence feuillus nobles est effectué selon la classification de Petro et Calvert à l'aide des équation de Havreljuk et al. (2015) pour l'option DHP_Provincial ou de Havreljuk en préparation pour l'option "DHP_Régionalisé". Le billonnage des feuillus intolérants et des résineux est fait à l'aide du modèle Sybille (Schneider et al. 2013).
+**e.** Le bouton "Réinitialiser" permet d'effacer les résultats de simulation et de revenir à l'étape d'initilisation du modèle.
+
+
 
 # **Références**
 
@@ -230,6 +241,8 @@ Lorsque la simulation est terminée, la page des résultats de la simulation s'a
 **Fortin, M. et L. Langevin.** 2010. Artémis-2009 : un modèle de croissance basé sur une approche par tiges individuelles pour les forêts du Québec. Gouvernement du Québec, Direction de la recherche forestière. Mémoire de recherche no 156. 48p.
 
 **Fortin, M.** 2014. Using a segmented logistic model to predict trees to be harvested in forest growth forecasts. Forest Systems 23(1): 139-152.
+
+**Guillemette, F., H. Power et S. Bédard.** 2020. Effets appréhendés de la maladie corticale du hêtre à l'échelle du calcul des possibilités forestières 2023-2028. Gouvernement du Québec, Direction de la recherche forestière. Avis technique SSRF-20. 16p. 
 
 **Havreljuk, F., F. Guillemette, I. Auger et S. Bédard.** (soumis). Modèles régionalisés de répartition des volumes par classes de qualité des billes pour l’érable à sucre et le bouleau jaune. Gouvernement du Québec, Direction de la recherche forestière. Note de recherche forestière. 
 
